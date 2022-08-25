@@ -14,6 +14,7 @@ Gives the user who react an predefined role
 - Statistics
   - User count
   - User with most messages
+- Weather (Zwickau)
 
 # Could-Have
 - Webinterface (go-gin & angular?)
