@@ -18,3 +18,4 @@ Gives the user who react an predefined role
 
 # Could-Have
 - Webinterface (go-gin & angular?)
+- Github API new Commit
