@@ -18,4 +18,10 @@ Gives the user who react an predefined role
 
 # Could-Have
 - Webinterface (go-gin & angular?)
-- Github API new Commit
+- Github API new commit or PR
+- Mini Games 
+  - Tic-Tac-Toe
+  - Scissor paper rock
+- Calculator
+- Fitness comparison (steps form phone / smartwatch)
+- Extract location from image
